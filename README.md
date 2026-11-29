@@ -98,9 +98,9 @@ Add screenshots from your **deployed** app before submission:
 - AI-generated appeal
 
 ## Deployment links
-- **GitHub:** https://github.com/Pazeerahmed/bloodconnect-ai
-- **Frontend (Vercel):** _Pending deployment_
-- **Backend (Cloudflare Workers):** _Pending deployment_
+- **GitHub:** https://github.com/sagheer-ahmed763/bloodconnect
+- **Frontend (Vercel):** https://blooddonorai.vercel.app/
+- **Backend (Cloudflare Workers):** https://bloodconnect-ai.pazeera76.workers.dev/
 
 ## Viva points
 **JWT:** signed login token verified by auth middleware. **bcryptjs:** hashes passwords instead of saving plaintext. **Zod:** validates user input. **CRUD:** create, read, update, delete donor profiles and blood requests. **Ownership:** authenticated user ID limits edits/deletes. **AI:** one Worker route drafts donation request text. **CORS:** restricts browser origins to local frontend and configured live frontend.
