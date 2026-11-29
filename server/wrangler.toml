@@ -1,0 +1,12 @@
+name = "bloodconnectai"
+main = "src/index.ts"
+compatibility_date = "2026-11-25"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+FRONTEND_URL = "https://blooddonorai.vercel.app"
+
+[ai]
+binding = "AI"
+[observability]
+enabled = true
